@@ -1,0 +1,14 @@
+# Data & Checkpoints
+data/
+checkpoints/
+submission/
+*.parquet
+*.model
+*.pkl
+*.zip
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
