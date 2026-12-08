@@ -20,6 +20,7 @@ End-to-end cascade pipeline for the **EReL@MIR Multimodal CTR Prediction Challen
    - Extends **Deep Interest Network (DIN)** with a 2-layer, 4-head **Transformer Encoder** (`GELU`, pre-norm, learned positional embeddings) over the user's interaction history (`max_len=64`).
    - Applies dual target-attention (`DIN_Attention`) across both raw sequence embeddings and Transformer-contextualized representations before feeding into a `[1024, 512, 256]` MLP classifier.
 
+![Architecture Technique MM-CTR WWW 2025](docs/architecture_MM-CTR.jpg)
 ---
 
 ## Results
